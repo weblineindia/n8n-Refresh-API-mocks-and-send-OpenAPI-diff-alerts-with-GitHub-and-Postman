@@ -1,0 +1,2 @@
+# n8n-Refresh-API-mocks-and-send-OpenAPI-diff-alerts-with-GitHub-and-Postman
+This workflow automatically updates your API mock server whenever OpenAPI specifications change in GitHub. It compares the old and new API specs, detects any changes, posts a summary to the related GitHub Pull Request and emails the team. This helps developers, testers and mobile teams stay synchronized and identify API changes early.
